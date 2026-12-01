@@ -1,0 +1,2006 @@
+{
+ "name": "Agent Harness Index for Companies",
+ "version": "1.0",
+ "read_date": "2026-11-28 (prices re-read 2026-12-01)",
+ "license": "CC-BY-4.0",
+ "maintainer": "CRHQ (crhq.ai), which is one of the products compared",
+ "questions": [
+  {
+   "id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "yes_means": "The maker runs the infrastructure and the updates."
+  },
+  {
+   "id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "yes_means": "Either the maker's docs say each customer gets an environment for that customer alone, or the product runs on the company's own machine, server or cloud account. The row says which."
+  },
+  {
+   "id": "3",
+   "question": "Is the core open source?",
+   "yes_means": "The source code is public under an open-source license."
+  },
+  {
+   "id": "4",
+   "question": "Is there a free plan?",
+   "yes_means": "Ongoing use at no cost (a paid trial doesn't count)."
+  },
+  {
+   "id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "yes_means": "The maker trains the models its agents use by default."
+  },
+  {
+   "id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "yes_means": "Documented browser use or browser automation."
+  },
+  {
+   "id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "yes_means": "Documented scheduled or recurring jobs."
+  },
+  {
+   "id": "8",
+   "question": "Can agents hand work to other agents?",
+   "yes_means": "Documented delegation or multi-agent handoff."
+  },
+  {
+   "id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "yes_means": "Documented persistent memory or file storage."
+  },
+  {
+   "id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "yes_means": "Documented custom skills, playbooks or instructions that agents reuse."
+  },
+  {
+   "id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "yes_means": "Documented multi-user access with roles."
+  },
+  {
+   "id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "yes_means": "Documented no-code way (by hand or by asking an agent) to create pages, views or dashboards where people see and act on the agents' work. A no-code agent builder alone does not count, since question 10 covers it."
+  },
+  {
+   "id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "yes_means": "Documented support for two or more model providers."
+  },
+  {
+   "id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "yes_means": "A public directory or marketplace, official or community, with a count shown or countable that day. The row says which kind."
+  },
+  {
+   "id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "yes_means": "Documented self-hosting or deployment into the customer's own cloud."
+  }
+ ],
+ "cells": [
+  {
+   "product": "Claude Code",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://code.claude.com/docs/en/claude-code-on-the-web.md",
+   "quote": "A cloud session is a Claude Code session that runs on cloud infrastructure. By default it runs on infrastructure Anthropic manages",
+   "read_date": "2026-11-28",
+   "note": "Applies to Claude Code in the cloud (claude.ai/code). The terminal CLI and IDE extensions are installed and run on the user's own machine."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "yes",
+   "source_url": "https://code.claude.com/docs/en/claude-code-on-the-web.md",
+   "quote": "Sessions your organization routes to a self-hosted environment run on your own infrastructure instead",
+   "read_date": "2026-11-28",
+   "note": "Met by self-hosted: the CLI runs on the user's own machine (docs 'Local: Your machine'), and cloud sessions can be routed to the organization's own self-hosted environment. The maker also documents Anthropic-managed cloud sessions (not counted for this answer)."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "no",
+   "source_url": "https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md",
+   "quote": "© Anthropic PBC. All rights reserved. Use is subject to Anthropic's Commercial Terms of Service.",
+   "read_date": "2026-11-28",
+   "note": "Licence file (LICENSE.md in github.com/anthropics/claude-code): proprietary, all rights reserved. Licence link: https://github.com/anthropics/claude-code/blob/main/LICENSE.md"
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "no",
+   "source_url": "https://claude.com/pricing",
+   "quote": "Claude Code No Yes Yes Yes",
+   "read_date": "2026-11-28",
+   "note": "Pricing page feature table, columns Free / Pro / Max / Ultra: Claude Code is marked No on Free and Yes on Pro, Max, Ultra. Claude Code is also usable with a pay-as-you-go Anthropic Console account (per docs overview)."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "yes",
+   "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
+   "quote": "Claude is a family of state-of-the-art large language models developed by Anthropic.",
+   "read_date": "2026-11-28",
+   "note": "Maker's wording is 'developed by Anthropic'; Claude Code runs Claude models by default (docs.claude.com model-config page)."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://code.claude.com/docs/en/chrome.md",
+   "quote": "Claude Code integrates with the Claude in Chrome browser extension to give you browser automation capabilities from the CLI",
+   "read_date": "2026-11-28",
+   "note": "Requires the Claude in Chrome browser extension."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://code.claude.com/docs/en/overview.md",
+   "quote": "Cloud scheduled tasks, formerly routines, run in the cloud, so they keep running even when your computer is off.",
+   "read_date": "2026-11-28",
+   "note": "Also: desktop scheduled tasks and /loop (session-scoped)."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://code.claude.com/docs/en/agent-teams.md",
+   "quote": "Teammates work independently, each in its own context window, and communicate directly with each other.",
+   "read_date": "2026-11-28",
+   "note": "Agent teams (subagents also documented at https://code.claude.com/docs/en/sub-agents.md)."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://code.claude.com/docs/en/memory.md",
+   "quote": "CLAUDE.md files and auto memory carry knowledge across sessions:",
+   "read_date": "2026-11-28",
+   "note": ""
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://code.claude.com/docs/en/skills.md",
+   "quote": "Create a SKILL.md file with instructions, and Claude adds it to its toolkit.",
+   "read_date": "2026-11-28",
+   "note": "Custom skills; CLAUDE.md instructions also documented."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://code.claude.com/docs/en/iam.md",
+   "quote": "Claude for Enterprise: adds domain capture, role-based permissions, and the compliance API.",
+   "read_date": "2026-11-28",
+   "note": "Applies to Claude for Team/Enterprise plans used with Claude Code. Custom roles documented at support.claude.com/en/articles/13930452."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "unknown",
+   "source_url": "https://code.claude.com/docs/en/overview.md ; https://code.claude.com/docs/en/desktop.md ; https://code.claude.com/docs/en/features-overview.md",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for a no-code way to create pages/views/dashboards for agent work in the Claude Code docs; none found there."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "unknown",
+   "source_url": "https://code.claude.com/docs/en/model-config.md ; https://code.claude.com/docs/en/third-party-integrations.md ; https://code.claude.com/docs/en/llm-gateway.md",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for a list of supported model providers; the pages describe Claude models served via Anthropic, Amazon Bedrock, Google Cloud, Microsoft Foundry or an LLM gateway; they do not list a second model provider."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/.claude-plugin/marketplace.json",
+   "quote": "Directory of popular Claude Code extensions including development tools, productivity plugins, and MCP integrations",
+   "read_date": "2026-11-28",
+   "note": "Kind: official (Anthropic-run marketplace claude-plugins-official, mostly partner plugins). Count on 2026-11-28: 317 plugins in marketplace.json; the separate community marketplace (anthropics/claude-plugins-community) lists 2,280. Docs: https://code.claude.com/docs/en/plugins/anthropic-marketplaces.md"
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "yes",
+   "source_url": "https://code.claude.com/docs/en/amazon-bedrock.md",
+   "quote": "Enable Anthropic models in your AWS account",
+   "read_date": "2026-11-28",
+   "note": "Met by self-hosted / own cloud account: CLI runs on the user's machine; models can be served from the customer's own AWS (Bedrock), Google Cloud or Microsoft Foundry account (docs https://code.claude.com/docs/en/third-party-integrations.md)."
+  },
+  {
+   "product": "Claude Code",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "$17/month (Pro, annual billing; $20 if billed monthly)",
+   "source_url": "https://claude.com/pricing",
+   "quote": "$17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+   "read_date": "2026-11-28",
+   "note": "Pro is the cheapest plan that includes Claude Code on the pricing page; Free plan is listed at $0 without Claude Code. Team and Enterprise are priced per seat."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans.md",
+   "quote": "Running Cowork in the cloud lets members run tasks on Anthropic's infrastructure instead of their own machines.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Cowork sessions in the cloud (maker-hosted; Team and Enterprise plans per this article, cloud sessions also described for Pro/Max/Ultra). Local sessions on the user's computer are also offered."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans.md",
+   "quote": "Local sessions: Claude’s work runs on the user’s computer, with code in an isolated virtual machine.",
+   "read_date": "2026-11-28",
+   "note": "Met by: self-hosted / own machine / own cloud account. Local sessions run on the user's own computer; the Claude Desktop 3P deployment mode routes inference through the company's own cloud provider account (see Q15). Cloud sessions run on Anthropic's infrastructure."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "no",
+   "source_url": "https://www.anthropic.com/legal/commercial-terms",
+   "quote": "(b) reverse engineer or duplicate the Services",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Claude (Cowork is a Claude feature). Anthropic's Commercial Terms say the customer must not reverse engineer or duplicate the Services. The Consumer Terms (https://www.anthropic.com/legal/consumer-terms) also bar decompiling or reverse engineering. No public source repository or open-source licence for Cowork found on the maker's pages."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "no",
+   "source_url": "https://claude.com/product/cowork",
+   "quote": "Works with a paid plan.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Claude Cowork. Product page lists Pro, Max, Ultra, Team and Enterprise as the plans that include it. The maker's pricing page also shows a separate Free Claude plan for chat; its 'Hand off and schedule tasks' row reads No for Free and Yes for Pro, Max and Ultra."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely.md",
+   "quote": "We use reinforcement learning to train Claude to recognize and refuse malicious instructions",
+   "read_date": "2026-11-28",
+   "note": "Cowork is Anthropic's agentic workspace (docs: 'Cowork, Anthropic's agentic workspace') and runs on Claude models (Opus, Sonnet, Haiku listed on claude.com). The quoted sentence is the maker's own statement that it trains Claude."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/16607400-use-the-built-in-browser-in-claude-cowork.md",
+   "quote": "Claude Cowork has a browser built into the Claude Desktop app.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: built-in browser in Claude Desktop (also Claude in Chrome). Product page: 'Claude opens a browser in the Cowork side panel'. Admin on/off controls exist for Team and Enterprise."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork.md",
+   "quote": "Scheduled tasks allow you to delegate work to Claude Cowork by creating tasks that run automatically on a recurring basis, or on demand.",
+   "read_date": "2026-11-28",
+   "note": "Available on all paid plans. Scheduled tasks run in the cloud, with no device online (same help centre)."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork.md",
+   "quote": "Parallel work: For complex tasks, Claude may coordinate multiple sub-agents working simultaneously.",
+   "read_date": "2026-11-28",
+   "note": "Sub-agent coordination within a task; plugins can bundle sub-agents (product page: 'Sub-agents: Specialized agents that handle specific tasks end-to-end')."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork.md",
+   "quote": "Memory is enabled for Cowork projects.",
+   "read_date": "2026-11-28",
+   "note": "Projects group tasks into workspaces 'with their own files, context, instructions, and memory'; Cowork in the cloud shares memory with chat; Dispatch article (13947068): 'Context carries across sessions'. Memory can be turned off per task."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude.md",
+   "quote": "Skills: Teach Claude how you like a task done, and it follows those steps whenever the task comes up.",
+   "read_date": "2026-11-28",
+   "note": "Skills and plugins are documented; Team/Enterprise owners can upload skills organization-wide (support article 12512180) and distribute plugins via private marketplaces."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans.md",
+   "quote": "Custom roles let you define which features your members can access.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Enterprise plan (custom roles, groups, Claude Cowork permission); Team plan has owner/member administration. Product page: 'Manage Cowork access across teams with role-based access controls.'"
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://support.claude.com/en/articles/9487310.md",
+   "quote": "a design, a deck, a document, a dashboard, or a small interactive tool.",
+   "read_date": "2026-11-28",
+   "note": "Quote defines an artifact as 'anything Claude makes for you that you'd put in front of someone'. Applies to: artifacts in Claude (available in Cowork / the unified Claude conversation). Artifacts are created by asking Claude; shared inside the organization with view/comment/edit access levels (article 9547008)."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "unknown",
+   "source_url": "https://claude.com/docs/third-party/claude-desktop/models.md ; https://claude.com/docs/third-party/claude-desktop/overview.md ; https://claude.com/product/cowork ; https://claude.com/pricing",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for documentation of models from more than one AI provider in Cowork. Pages checked list Claude models (Opus, Sonnet, Haiku), which can be reached through the Claude API, Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry or an Anthropic-Messages-API gateway."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://claude.com/plugins",
+   "quote": "Browse plugins that bundle tools, skills, and integrations for one-click installation.",
+   "read_date": "2026-11-28",
+   "note": "547 plugins shown on 2026-11-28 (official: Claude Marketplace on claude.com, run by Anthropic; entries marked 'Anthropic verified' plus submitted plugins). Filter shows 'Works with Claude / Claude Code'; plugins are documented as usable in Cowork."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "yes",
+   "source_url": "https://claude.com/docs/third-party/claude-desktop/overview.md",
+   "quote": "Because inference runs in your cloud tenant, Claude Desktop on 3P operates inside whatever compliance boundary your provider and region give you.",
+   "read_date": "2026-11-28",
+   "note": "Met by: self-hosted / own machine / own cloud account. Applies to: Claude Desktop on third-party (3P) deployment mode with Cowork, using Amazon Bedrock or Google Cloud's Agent Platform in the company's own cloud account (Microsoft Foundry and own gateway also listed); conversations stored on the user's machine."
+  },
+  {
+   "product": "Claude Cowork",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "$20/month per user (Pro, billed monthly); $17/month billed annually",
+   "source_url": "https://claude.com/product/cowork",
+   "quote": "Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+   "read_date": "2026-11-28",
+   "note": "Plan: Pro (includes Claude Cowork). Other published plans: Max $100/month, Ultra $200/month, Team $20/seat/month (teams of 2 to 150), Enterprise (contact). A Free Claude plan exists for chat only; Cowork is listed as included from the paid plans."
+  },
+  {
+   "product": "Codex",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/cloud.md",
+   "quote": "Give Codex coding tasks to work through in the cloud, from investigating bugs to building features.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Codex Cloud (maker-hosted; OpenAI runs the infrastructure and updates). The CLI and IDE extension run on the user's own computer."
+  },
+  {
+   "product": "Codex",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "yes",
+   "source_url": "https://github.com/openai/codex",
+   "quote": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
+   "read_date": "2026-11-28",
+   "note": "self-hosted / own machine. applies to: Codex CLI (also runs in own environments via SSH remote connections). Codex Cloud is the maker-hosted option (each task has its own workspace)."
+  },
+  {
+   "product": "Codex",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "yes",
+   "source_url": "https://raw.githubusercontent.com/openai/codex/main/LICENSE",
+   "quote": "Apache License Version 2.0, January 2004",
+   "read_date": "2026-11-28",
+   "note": "Apache-2.0. applies to: Codex CLI, SDK and app-server sources in github.com/openai/codex (README: 'This repository is licensed under the Apache-2.0 License'). OpenAI's Open Source page marks the IDE extension and Codex cloud as 'Not open source'."
+  },
+  {
+   "product": "Codex",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "yes",
+   "source_url": "https://developers.openai.com/codex/pricing",
+   "quote": "Free Explore Codex capabilities on quick coding tasks. $0 /month",
+   "read_date": "2026-11-28",
+   "note": "Ongoing free plan: the ChatGPT Free plan includes Codex ('GPT-6 Luna at Standard speed in the desktop app, subject to rollout'). Cheapest paid: Go $8/month."
+  },
+  {
+   "product": "Codex",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/models.md",
+   "quote": "This guide introduces our latest models, shows where each one shines, and helps you find a starting point for your work.",
+   "read_date": "2026-11-28",
+   "note": "OpenAI's own Models page for ChatGPT Work and Codex lists the GPT models (e.g. GPT-6.1 Sol, GPT-6.2 Astra) as OpenAI's models used by default in Codex. applies to: Codex with ChatGPT sign-in."
+  },
+  {
+   "product": "Codex",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/browser.md",
+   "quote": "ask Codex to open a URL, interact with the page, and check the result in the cloud browser.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Codex Cloud (cloud browser / Browser Use) and the ChatGPT desktop app built-in browser; Browser is not offered in CLI/IDE per the same page."
+  },
+  {
+   "product": "Codex",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/automations.md",
+   "quote": "Schedule recurring tasks to run in the background.",
+   "read_date": "2026-11-28",
+   "note": "Scheduled tasks (also called automations); also event-triggered tasks on supported plans. Created in ChatGPT web or the desktop app; Team Tasks for shared team schedules (https://learn.chatgpt.com/docs/enterprise/teams)."
+  },
+  {
+   "product": "Codex",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/agent-configuration/subagents.md",
+   "quote": "ChatGPT Work and Codex can run subagent workflows by spawning specialized agents in parallel and then collecting their results in one response.",
+   "read_date": "2026-11-28",
+   "note": "Subagents; custom agents can be defined in local Codex clients (desktop app, CLI, IDE extension)."
+  },
+  {
+   "product": "Codex",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/customization/memories.md",
+   "quote": "Memories let ChatGPT and Codex carry useful context from earlier work into future work.",
+   "read_date": "2026-11-28",
+   "note": "applies to: local Codex clients store memories under the Codex home directory on the machine; ChatGPT Work uses ChatGPT memory. Cloud environments can also keep saved state (https://learn.chatgpt.com/docs/environments/cloud-environments)."
+  },
+  {
+   "product": "Codex",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/build-skills.md",
+   "quote": "A skill packages instructions, resources, and optional scripts so either product can follow a workflow reliably.",
+   "read_date": "2026-11-28",
+   "note": "Skills (SKILL.md, open agent skills standard) plus custom instructions via AGENTS.md (https://learn.chatgpt.com/docs/agent-configuration/agents-md) and plugins."
+  },
+  {
+   "product": "Codex",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions.md",
+   "quote": "Workspace owners can create custom roles for role-based access control (RBAC) and assign them through groups or directly to members where supported.",
+   "read_date": "2026-11-28",
+   "note": "applies to: ChatGPT Enterprise workspaces. Pricing page lists role-based access control (RBAC) under Enterprise & Edu; Business plan lists 'A secure, dedicated workspace with essential admin controls'."
+  },
+  {
+   "product": "Codex",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/sites.md",
+   "quote": "Describe a website, web app, or game in ChatGPT or Codex, then use Sites to publish it.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Sites in ChatGPT/Codex (no-code, by describing it). The page shows dashboard, tracker and resource-hub examples; ChatGPT Space also holds shared pages (https://learn.chatgpt.com/docs/space)."
+  },
+  {
+   "product": "Codex",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://learn.chatgpt.com/docs/config-file/config-advanced.md",
+   "quote": "A model provider defines how Codex connects to a model (base URL, wire API, authentication, and optional HTTP headers).",
+   "read_date": "2026-11-28",
+   "note": "Built-in provider IDs listed: openai, ollama, lmstudio, amazon-bedrock, amazon-bedrock-runtime, gcp; docs example also shows a custom Mistral provider. Default is OpenAI models. applies to: local Codex clients (CLI, desktop app, IDE extension)."
+  },
+  {
+   "product": "Codex",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "unknown",
+   "source_url": "https://learn.chatgpt.com/docs/skills-and-plugins.md ; https://learn.chatgpt.com/docs/plugins.md ; https://developers.openai.com/plugins ; https://github.com/openai/plugins ; https://github.com/openai/skills",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for a public count of entries in the universal plugin directory shared by ChatGPT and Codex (official). No count shown on the pages checked. The official github.com/openai/plugins marketplace.json lists 65 plugins on 2026-11-28; official github.com/openai/skills curated folder lists 39 skills."
+  },
+  {
+   "product": "Codex",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "yes",
+   "source_url": "https://github.com/openai/codex",
+   "quote": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
+   "read_date": "2026-11-28",
+   "note": "self-hosted / own machine. applies to: Codex CLI. Docs also cover pointing Codex at models in the customer's own Amazon Bedrock account or Google Cloud Vertex AI project, and a self-hosted configuration server."
+  },
+  {
+   "product": "Codex",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "Free ($0/month on the ChatGPT Free plan)",
+   "source_url": "https://developers.openai.com/codex/pricing",
+   "quote": "Free Explore Codex capabilities on quick coding tasks. $0 /month",
+   "read_date": "2026-11-28",
+   "note": "Plan: ChatGPT Free (includes Codex, 'GPT-6 Luna at Standard speed in the desktop app, subject to rollout'). Cheapest paid: Go $8/month; Plus $20/month; Pro from $100/month; Business $20/user/month (2+ users, billed annually; $25 billed monthly); Enterprise & Edu: contact sales. Codex is included in ChatGPT plans; API-key use is billed at API pricing."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "no",
+   "source_url": "https://openclaw.ai",
+   "quote": "No subscription. No hosted tier. No token.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Maker's home page says there is no hosted tier; the software is installed and updated by the user. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "yes",
+   "source_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md",
+   "quote": "State, memory, and credentials live on your hardware.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Met as: self-hosted / own machine / own cloud account (maker docs also cover running the Gateway on a Linux server or cloud VPS). Home page: \"Runs on your machine\". No maker-hosted single-tenant environment is offered. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "yes",
+   "source_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/LICENSE",
+   "quote": "MIT License",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Licence: MIT (Copyright 2026 OpenClaw Foundation). Public repo github.com/openclaw/openclaw. Home page: \"keeps the whole product MIT licensed\"."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "yes",
+   "source_url": "https://openclaw.ai/enterprise",
+   "quote": "Self-hosting is free for any organization.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Free open-source software; no hosted plan. Home page: \"No subscription.\" and \"There is no enterprise edition and no paid version.\" Costs of model providers' APIs are separate and set by those providers. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "no",
+   "source_url": "https://docs.openclaw.ai/concepts/model-providers/official-provider-plugins",
+   "quote": "Fresh setup default: openai/gpt-6-astra",
+   "read_date": "2026-11-28",
+   "note": "Applies to OpenClaw (self-hosted software; no hosted version exists). Provider docs list bundled provider plugins (OpenAI, Anthropic, Google Gemini and others). Model reference index: https://docs.openclaw.ai/concepts/model-providers. The maker (OpenClaw Foundation) is not presented as a model trainer."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://docs.openclaw.ai/tools/browser",
+   "quote": "OpenClaw can run a dedicated Chrome/Brave/Edge/Chromium profile that the agent controls.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Browser tool: the agent opens tabs, reads pages, clicks and types in an agent-only browser profile; docs also describe attaching to a signed-in Chrome session and hosted CDP browsers. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://docs.openclaw.ai/automation/cron-jobs",
+   "quote": "Automations are OpenClaw's built-in scheduler.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Scheduled jobs: one-shot (at), fixed interval (every) and cron expressions with timezone (docs.openclaw.ai/automation/cron-jobs/schedules); also webhooks and Gmail PubSub triggers. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://docs.openclaw.ai/tools/subagents",
+   "quote": "Sub-agents are background agent runs spawned from an existing agent run.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Sub-agents via sessions_spawn (docs.openclaw.ai/concepts/session-tool: \"Spawn an isolated sub-agent session for background work\"); also multiple isolated agents with routing in one Gateway (docs.openclaw.ai/concepts/multi-agent). OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://docs.openclaw.ai/concepts/memory",
+   "quote": "OpenClaw remembers things by writing plain Markdown files in your agent's workspace",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Persistent memory files (MEMORY.md, USER.md, dated daily notes) kept in the agent's workspace on disk; page title \"How OpenClaw remembers things across sessions\". OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://docs.openclaw.ai/tools/creating-skills",
+   "quote": "Skills teach the agent how and when to use tools.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Custom SKILL.md skills in the workspace skills/ folder, plus personal skills on a shared Gateway; reusable across sessions. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://docs.openclaw.ai/concepts/multi-user",
+   "quote": "Multi-user mode lets several trusted people operate the same OpenClaw agent.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Multi-user mode adds session ownership, participants, presence; permissions come from operator scopes (operator.read / operator.write / operator.admin; docs.openclaw.ai/gateway/operator-scopes). Maker's wording on scope: scopes are \"a control-plane guardrail inside one trusted Gateway operator domain\"; separate agents or Gateways are recommended where people must not access each other's sessions. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://docs.openclaw.ai/web/dashboards",
+   "quote": "a grid of live widgets your agent builds for you",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Session Dashboards in the Control UI: agent-built widgets, boards and tabs, created by asking the agent; people view and interact with them next to the chat. Dashboard-enabled threads are browsable at /dashboards. Optional Workboard plugin adds boards for agent-owned issues and sessions. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md",
+   "quote": "Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Providers named in the maker's docs include OpenAI, Anthropic, Google (Gemini / Vertex AI), Ollama, LM Studio, Qwen, and custom OpenAI-compatible endpoints; Maker's docs list a bundled provider plugin per provider at docs.openclaw.ai/concepts/model-providers/official-provider-plugins (\"a bundled provider such as OpenAI, Anthropic, or Google\"). OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://docs.openclaw.ai/clawhub",
+   "quote": "ClawHub is the public registry for OpenClaw skills and plugins.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (ClawHub is used by OpenClaw installs). Count seen 2026-11-28: at least 11,753 skills listed by the public ClawHub API (clawhub.ai/api/v1/skills, read 60 pages, more remained) and the rendered page clawhub.ai/plugins shows the heading \"Plugins 2.8K\". Kind: official registry (site footer \"OpenClaw Foundation\"; has an 'Official creators' section) holding entries published by community creators and official creators. The skills page itself shows 20 cards and a \"Load more\" button, no total. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "yes",
+   "source_url": "https://docs.openclaw.ai/vps",
+   "quote": "Run the OpenClaw Gateway on any Linux server or cloud VPS.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Met as: self-hosted / own machine / own cloud account. Docs cover Docker, Kubernetes (docs.openclaw.ai/install/kubernetes), and VPS guides for Azure, GCP, Hetzner, Fly.io, DigitalOcean and others. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "OpenClaw",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "Free",
+   "source_url": "https://openclaw.ai",
+   "quote": "There is no enterprise edition and no paid version.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: self-hosted OpenClaw (the open-source software the maker publishes). Plan: open-source software (MIT), no subscription; free to download and run. Cheapest paid plan: none published. No pricing page on the maker's sites (openclaw.ai/pricing returns 404). Model-provider usage is billed by whichever provider the user connects. OpenClaw Cloud: no OpenClaw Cloud page or product found on the maker's sites (openclaw.ai, docs.openclaw.ai, clawhub.ai); openclaw.ai says \"No subscription. No hosted tier.\" (https://openclaw.ai)."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://portal.nousresearch.com/cloud",
+   "quote": "Hermes Cloud runs your own hosted Hermes Agent on a dedicated cloud instance that stays always on, with its own workspace and dashboard.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Hermes Cloud (maker-hosted, Nous Portal). The open-source software is also separately installable."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "yes",
+   "source_url": "https://portal.nousresearch.com/cloud",
+   "quote": "Hermes Cloud runs your own hosted Hermes Agent on a dedicated cloud instance that stays always on, with its own workspace and dashboard.",
+   "read_date": "2026-11-28",
+   "note": "met two ways: (a) maker-hosted single-tenant environment (Hermes Cloud, a dedicated cloud instance per agent; Hermes Business states 'an isolated tenant per team on Nous infrastructure'); (b) self-hosted / own machine / own cloud account (README: runs on a VPS, Docker, SSH, etc.)."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "yes",
+   "source_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/LICENSE",
+   "quote": "MIT License",
+   "read_date": "2026-11-28",
+   "note": "licence: MIT (OSI-approved), copyright Nous Research. Applies to: Hermes Agent core (github.com/NousResearch/hermes-agent)."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "yes",
+   "source_url": "https://hermes-agent.nousresearch.com/",
+   "quote": "Hermes Agent is free and open source under the MIT license.",
+   "read_date": "2026-11-28",
+   "note": "free open-source software; self-run. Also a Nous Portal 'Free' plan at '$0, pay as you go' (free models only) per the same page. Model providers and optional hosted services have their own pricing."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "unknown",
+   "source_url": "https://hermes-agent.nousresearch.com/docs/ ; https://hermes-agent.nousresearch.com/docs/getting-started/quickstart ; https://hermes-agent.nousresearch.com/docs/integrations/providers",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Re-checked 2026-11-28 under policy (b). Docs home: 'Built by model trainers - Created by Nous Research, the lab behind Hermes, Nomos, and Psyche. Works with Nous Portal, OpenRouter, OpenAI, or any endpoint'. The quickstart has the user choose a provider at setup ('How do you want to power Hermes?') and names no default model, so neither yes nor no applies."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/browser",
+   "quote": "The browser toolset gives the agent a real web browser.",
+   "read_date": "2026-11-28",
+   "note": "browser_exec drives a real browser over Chrome DevTools Protocol (navigate, click, type, scrape, screenshot). Applies to: Hermes Agent (all editions)."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/cron",
+   "quote": "Schedule tasks to run automatically with natural language or cron expressions.",
+   "read_date": "2026-11-28",
+   "note": "built-in cron scheduler with delivery to messaging platforms; documented as running unattended through the gateway."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation",
+   "quote": "The delegate_task tool spawns child AIAgent instances with isolated context, inherited tool access, and their own terminal sessions.",
+   "read_date": "2026-11-28",
+   "note": "delegate_task for subagents; a separate Kanban Multi-Agent page documents a task board coordinating multiple Hermes profiles."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/memory",
+   "quote": "MEMORY.md and USER.md carry the essentials into the next session",
+   "read_date": "2026-11-28",
+   "note": "persistent memory files (MEMORY.md, USER.md) plus session search; skills and conversations are also stored between sessions. Hermes Cloud: 'its own dedicated, persistent workspace'."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills",
+   "quote": "Skills are on-demand knowledge documents the agent can load when needed.",
+   "read_date": "2026-11-28",
+   "note": "users and agents can create their own skills (SKILL.md format; see developer-guide/creating-skills); skills live in ~/.hermes/skills/. Hermes Business: skills any member builds are published to a team library."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://portal.nousresearch.com/business",
+   "quote": "Owners and admins manage roles, caps, and API keys; members just sign in and go.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Hermes Business (Nous Portal, self-serve on Nous infrastructure; invite members by email from the Team page). The open-source self-run software documents chat-platform allowlists and admin lists for gateway users."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "unknown",
+   "source_url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/web-dashboard ; https://hermes-agent.nousresearch.com/docs/user-guide/features/extending-the-dashboard ; https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban ; https://portal.nousresearch.com/business",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "looked for a documented no-code way to create pages, views or dashboards for people to see and act on agents' work."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://hermes-agent.nousresearch.com/docs/llms.txt",
+   "quote": "Works with Nous Portal, OpenRouter, OpenAI, Anthropic, Google, or any OpenAI-compatible endpoint.",
+   "read_date": "2026-11-28",
+   "note": "providers include Nous Portal, OpenRouter, OpenAI, Anthropic, Google and any OpenAI-compatible endpoint; switch with 'hermes model'. Nous Portal lists 200+ models from several labs."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://hermes-agent.nousresearch.com/marketplace",
+   "quote": "Updated 1 hour ago · 2,684 plugins",
+   "read_date": "2026-11-28",
+   "note": "count shown on the page that day: 2,684 plugins (page title 'Skills & Plugins'). Kind: official marketplace run by Nous Research ('Official Marketplace'); entries are mostly community-built ('Built by the community, for the community') plus some official plugins by NousResearch."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "yes",
+   "source_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md",
+   "quote": "Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle.",
+   "read_date": "2026-11-28",
+   "note": "self-hosted / own machine / own cloud account: documented install via curl script, Docker, Nix, SSH/Modal/Daytona terminal backends. Enterprise page also mentions on-prem and private cloud deployments for organisations over 500 people."
+  },
+  {
+   "product": "Hermes Agent",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "Free (open-source software); Nous Portal plans: Free $0 pay-as-you-go; Plus $20/month",
+   "source_url": "https://hermes-agent.nousresearch.com/",
+   "quote": "Hermes Agent is free and open source under the MIT license.",
+   "read_date": "2026-11-28",
+   "note": "plan: Hermes Agent (MIT, self-run) — free; Nous Portal 'Free' plan '$0, pay as you go' with free models only. Cheapest paid plan: Plus, $20 / month (free and paid models, hosted tools, one Cloud agent 4 GB RAM / 25 GB disk); Super $100 / month; Ultra $200 / month. Business and Enterprise: contact / not published on the page read."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/product/sandbox",
+   "quote": "Each Kylon-hosted agent gets its own cloud computer, kept between turns and paused when idle.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Kylon hosted workspace (web, macOS, iOS, iPadOS, Android apps); the maker hosts the agents' cloud computers and the service."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/product/sandbox",
+   "quote": "Each Kylon-hosted agent gets its own cloud computer, kept between turns and paused when idle.",
+   "read_date": "2026-11-28",
+   "note": "Met by: maker-hosted environment for that customer alone (one cloud computer per Kylon-hosted agent; the same page: \"Each hosted agent works in its own cloud computer\"). Data stored mainly on Google Cloud Platform in the United States (kylon.io/help/where-data-is-stored)."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "no",
+   "source_url": "https://kylon.io/terms",
+   "quote": "reverse engineering it except where permitted by law",
+   "read_date": "2026-11-28",
+   "note": "Terms of Service list reverse engineering the Service as misuse. Maker's GitHub org (KylonAI) has one public repo, self-driving-crm (MIT, https://raw.githubusercontent.com/KylonAI/self-driving-crm/main/LICENSE), described as skills built on Kylon; that is not the platform itself."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "no",
+   "source_url": "https://kylon.io/what-is-kylon",
+   "quote": "Start with a free trial. A card is required, and you are not charged if you cancel before the trial ends.",
+   "read_date": "2026-11-28",
+   "note": "Pricing page (kylon.io/pricing): Core from $50/mo for 500 credits; Pro and Ultra through sales."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "no",
+   "source_url": "https://kylon.io/product/models",
+   "quote": "Claude, GPT, Gemini and open models, reached through Kylon's gateway.",
+   "read_date": "2026-11-28",
+   "note": "Maker's page says the models behind its hosted agents are Claude, GPT, Gemini and open models reached through its gateway; help centre lists AI providers such as Anthropic, OpenAI, Google and Cerebras as subprocessors."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/product/sandbox",
+   "quote": "a hosted agent opens a real browser window on its cloud computer and works through the pages.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Kylon-hosted agents. Maker states the browser runs in room and thread conversations, not in Automation runs or sub-agent jobs."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/product/workflows",
+   "quote": "Run on demand, once at a set time, at an interval, or on a schedule in your time zone, as often as every 10 minutes.",
+   "read_date": "2026-11-28",
+   "note": "Product feature called Automations (also event triggers: App records, webhooks)."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/product/agents",
+   "quote": "Yes. It mentions the other agent, or opens a thread whose first message is the brief, and that agent picks the work up.",
+   "read_date": "2026-11-28",
+   "note": "Maker also documents sub-agents (helpers started by a hosted agent) and handoffs between Kylon-hosted agents and brought agents (Claude Code, Codex, Devin) in one room."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/product/memory",
+   "quote": "Each agent keeps typed memory entries, scoped to where they apply.",
+   "read_date": "2026-11-28",
+   "note": "Persistent per-agent memory plus shared company knowledge files; each Kylon-hosted agent's cloud computer is 'kept between turns' with its own files (see /product/sandbox)."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/product/skills",
+   "quote": "A skill is how your team does a job, written down once: instructions in a SKILL.md, plus any scripts or templates it needs.",
+   "read_date": "2026-11-28",
+   "note": "Custom skills written by the team, installed on chosen agents; private until shared."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/product/access",
+   "quote": "The workspace has an owner, admins and members, and each room has admins and members.",
+   "read_date": "2026-11-28",
+   "note": "Roles apply to workspace and rooms; each agent also has its own access list with member and admin roles."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://kylon.io",
+   "quote": "Describe what you need in plain words, and an agent builds the app, page or workflow for you to review.",
+   "read_date": "2026-11-28",
+   "note": "Maker's 'Apps': agents build internal apps, dashboards and published pages from a chat; records are viewable in a Data Viewer and a person publishes the App (see /product/build-and-ship)."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/product/models",
+   "quote": "One gateway to Claude, GPT, Gemini and open models.",
+   "read_date": "2026-11-28",
+   "note": "Providers named by the maker: Claude, GPT, Gemini and open models. Brought agents (Claude Code, Codex, Devin) use their own provider accounts."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://kylon.io/integrations",
+   "quote": "Connect your CRM, email, analytics, code, and 3,000+ other tools.",
+   "read_date": "2026-11-28",
+   "note": "Count shown by the maker that day: '3,000+ integrations'; kind: official (the maker's own integrations page). Individual integration pages are also published under /integrations."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "unknown",
+   "source_url": "https://kylon.io/help/where-data-is-stored ; https://kylon.io/product/sandbox ; https://docs.kylon.io/llms.txt ; https://kylon.io/product",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for documented self-hosting of the Kylon workspace or deployment into a customer's own cloud account. Pages describe Kylon-hosted agents and agents brought by members that run on the member's own computer and connect through the Kylon CLI."
+  },
+  {
+   "product": "Kylon",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "$50/month (Core plan, per workspace); no per-seat charge",
+   "source_url": "https://kylon.io/pricing",
+   "quote": "$50/mo · 500 credits",
+   "read_date": "2026-11-28",
+   "note": "Plan: Core, from $50/mo for 500 credits, up to 10 agents, rooms/threads/workflows/apps, 3,000+ integrations, email support; tiers up to $800/mo for 8,000 credits; Pro/Ultra custom via sales. A free trial (card required) is described on /what-is-kylon."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://www.microsoft.com/en-us/microsoft-365-copilot/microsoft-copilot-studio",
+   "quote": "Copilot Managed Runtime is Microsoft's managed hosting and execution layer for solutions built across Copilot Studio",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Copilot Studio cloud service (Microsoft-hosted). Docs also describe Microsoft-hosted infrastructure for apps and a Microsoft-managed hosted browser."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "unknown",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio ; https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-where-computer-use-runs ; https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for: documentation that each customer's agents run in an environment used by that customer alone, or run on the company's own machine/server/cloud account. Pages list Power Platform environments and (for computer use) bring-your-own machine options."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "no",
+   "source_url": "https://www.microsoft.com/licensing/terms/product/ForallOnlineServices/all",
+   "quote": "to reverse engineer any Online Service or exfiltrate the weights of any AI models or otherwise discover any underlying components",
+   "read_date": "2026-11-28",
+   "note": "Microsoft Product Terms, universal terms for Online Services (Acceptable Use Policy): customers may not use an Online Service to reverse engineer it. The page names Online Services in general; it does not name Copilot Studio. Applies to the Copilot Studio service."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "no",
+   "source_url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio",
+   "quote": "Copilot Studio is sold as tenant-wide license which includes Copilot Credit capacity packs of 25,000 Copilot Credits each, priced at $200.00 /pack/month.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: standalone Copilot Studio. Plans listed: pre-purchase, pay-as-you-go (no upfront commitment), AI Flex (coming soon); all paid. A free trial is also offered on the page ('Try Copilot Studio for free'); a trial is not counted."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "no",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+   "quote": "Microsoft Copilot Studio supports AI models from multiple providers, each with different capabilities and availability requirements.",
+   "read_date": "2026-11-28",
+   "note": "Applies to agents using the Microsoft Copilot harness. The model availability table lists providers OpenAI, Anthropic, Mistral and SpaceXAI; Microsoft is not listed as a provider in that table."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use",
+   "quote": "Computer use is a tool in Copilot Studio that lets your agent interact with and automate tasks on a Windows computer.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: agents/agent flows on the standard harness (page header). Page says it works with websites and desktop apps; runs on hosted browser (preview), Cloud PC pool (preview) or bring-your-own machine."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger",
+   "quote": "an agent can respond when an item is created in SharePoint, an email arrives, or a scheduled time occurs.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: agents on the Microsoft Copilot harness (preview docs). Triggers overview also documents a Recurrence trigger ('A set amount of time passed')."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-other-agents",
+   "quote": "Connected agents are agents your primary agent can invoke during a conversation.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Microsoft Copilot harness. Connects Copilot Studio agents, Microsoft Foundry agents, A2A remote agents and Microsoft 365 Agents SDK agents. Product page also lists multi-agent orchestration."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview",
+   "quote": "Memory lets an agent carry what it learns into later conversations, such as a person's role, preferences, and corrections.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Microsoft Copilot harness and Customer Conversation harness. Page says memory is rolling out for GA and might be in preview in some regions; memories are kept separately for each user account."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-overview",
+   "quote": "Agent skills are packages of instructions, scripts, and resources that give agents specialized capabilities and domain expertise.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Microsoft Copilot harness (custom skills created, uploaded, shared and reused across agents); custom agent instructions also documented."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-sharing-controls-limits",
+   "quote": "applying the Editor and Viewer permission assignments to individuals who need to access Copilot Studio",
+   "read_date": "2026-11-28",
+   "note": "Roles: Editor and Viewer sharing roles plus Power Platform environment security roles. Pricing page also lists 'Co-author and collaborate on agents'."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/apps-experience/apps-overview",
+   "quote": "Describe your business need in plain language. The agent generates a working app that includes a data model, logic, and user interface.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: app creation in Copilot Studio (powered by the GitHub Copilot harness; usage billed in Copilot Credits). Create-app page: \"Create an app by describing the problem you want to solve in natural language.\""
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+   "quote": "Copilot Studio supports AI models from OpenAI, Anthropic, SpaceXAI, and Mistral.",
+   "read_date": "2026-11-28",
+   "note": "Providers: OpenAI, Anthropic, SpaceXAI, Mistral (availability depends on region and admin settings). Applies to: Microsoft Copilot harness."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://www.microsoft.com/en-us/microsoft-365-copilot/microsoft-copilot-studio",
+   "quote": "connecting to your apps, sites, files and business, which includes Work IQ, 1500+ pre-built data connectors, and MCP servers.",
+   "read_date": "2026-11-28",
+   "note": "Count: 1,500+ pre-built data connectors as shown on the maker's page that day. Library kind: official (Microsoft). Count taken from the maker's stated figure."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "unknown",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio ; https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance ; https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-where-computer-use-runs",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for: documented self-hosting of Copilot Studio or deployment into the customer's own cloud account. Pages describe Power Platform environments, virtual network support for outbound connections, and bring-your-own machine for computer use."
+  },
+  {
+   "product": "Microsoft Copilot Studio",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "$200.00 per pack per month (25,000 Copilot Credits per tenant-wide capacity pack); pay-as-you-go meter with no upfront commitment also offered",
+   "source_url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio",
+   "quote": "Copilot Credit capacity packs of 25,000 Copilot Credits each, priced at $200.00 /pack/month.",
+   "read_date": "2026-11-28",
+   "note": "Plan: standalone Copilot Studio capacity pack (tenant-wide, 25,000 Copilot Credits/month); also pay-as-you-go meter and pre-purchase plan (up to 20% saving on prepaid commit units). No free plan; free trial offered. Microsoft 365 Copilot (from $30.00) includes internal agent building at no extra cost per the page."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://www.salesforce.com/platform/what-is-hyperforce/",
+   "quote": "It’s our cloud-native architecture that enables you to run your AI agents and apps securely and at scale anywhere in the world.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Salesforce-hosted Agentforce (runs on Salesforce's Hyperforce public-cloud infrastructure; Salesforce operates the platform)."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "unknown",
+   "source_url": "https://www.salesforce.com/agentforce/ ; https://www.salesforce.com/platform/what-is-hyperforce/ ; https://www.salesforce.com/agentforce/pricing/",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for maker docs stating a single-customer-only environment for agents, or deployment on the company's own machine/server/cloud account."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "no",
+   "source_url": "https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/salesforce_MSA.pdf",
+   "quote": "disassemble, reverse engineer, or decompile a Service",
+   "read_date": "2026-11-28",
+   "note": "Salesforce Main Services Agreement (PDF dated October 15, 2026, section on use of Services, item (j)): 'except to the extent permitted by applicable law, disassemble, reverse engineer, or decompile a Service'. PDF text extracted locally from the maker's file; the PDF does not name Agentforce. Applies to Agentforce as a Salesforce Service."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "yes",
+   "source_url": "https://www.salesforce.com/agentforce/pricing/",
+   "quote": "Get started with Agentforce for free, for any use case.",
+   "read_date": "2026-12-01",
+   "note": "applies to: Salesforce Foundations, listed at $0 on the Agentforce pricing page; activated by existing Salesforce customers (\"Add to my Contract\"). Includes Agentforce Builder, Agent Script, Prompt Builder; Salesforce Foundations page says 450k Flex Credits included \"to get started (restrictions apply)\". Re-read 1 Dec: the pricing page states no contract requirement for Foundations."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "unknown",
+   "source_url": "https://help.salesforce.com/s/articleView?language=en_US&id=ai.agent_setup_select_model_provider.htm&type=5",
+   "quote": "Agents created in the new Agentforce Builder use GPT-4.1",
+   "read_date": "2026-11-28",
+   "note": "Under 'Salesforce Default' (a managed mix of models Salesforce selects); AWS-Hosted option uses Anthropic Claude Haiku 4.5, Google Gemini option uses Gemini 3.5 Flash. Same page: 'specific tasks, such as subagent classification or citations, may use Salesforce-owned models.' Judgement call: reasoning engine default is a provider's model; Salesforce is not presented as training it. The same page also says some tasks may use Salesforce-owned models."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "unknown",
+   "source_url": "https://www.salesforce.com/agentforce/ ; https://www.salesforce.com/agentforce/how-it-works/ ; https://developer.salesforce.com/docs/ai/agentforce/guide/get-started-agents.html",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for documented browser use or browser automation by Agentforce agents."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://help.salesforce.com/s/articleView?language=en_US&id=release-notes.rn_sales_agents_prospecting_automate_runs.htm&release=264&type=5",
+   "quote": "Configure your prospecting agent to run automatically at a time that works for your team.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Agentforce Sales prospecting agent (Winter '27 release note: set day, time and how often the agent runs). Scheduling for other agent types not checked."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://www.salesforce.com/agentforce/multi-agent-orchestration/",
+   "quote": "Create a primary agent to route tasks to a team of specialized agents",
+   "read_date": "2026-11-28",
+   "note": "Multi-Agent Orchestration: primary agent delegates to secondary agents; page also describes Agent2Agent (A2A) support for third-party agents."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-about.html",
+   "quote": "Agent Memory provides persistent recall of past interactions and accumulated knowledge about each individual your agents serve.",
+   "read_date": "2026-11-28",
+   "note": "Agent Memory stored in Data 360 (episodic and semantic memory; persists indefinitely unless deleted)."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://www.salesforce.com/agentforce/",
+   "quote": "defining subagents, writing natural language instructions within that subagent, and creating a library of actions for it to choose from",
+   "read_date": "2026-11-28",
+   "note": "Agentforce Builder: custom subagents, instructions and actions; Agent Script also documented."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://help.salesforce.com/s/articleView?language=en_US&id=ai.agent_manage_aea_access.htm&type=5",
+   "quote": "Control user access to specific Agentforce Employee agents with permission sets or profiles.",
+   "read_date": "2026-11-28",
+   "note": "applies to: Agentforce Employee agents; access governed by Salesforce permission sets and profiles (users must hold Manage AI Agents or Customize Application to build and manage them)."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://www.salesforce.com/agentforce/grid/",
+   "quote": "Analyze all of your data in a spreadsheet style workspace — no coding required",
+   "read_date": "2026-11-28",
+   "note": "applies to: Agentforce Grid, a no-code spreadsheet-style workspace where teams run agents and actions, inspect cell outputs and update CRM records, trigger flows or send Slack messages. Judgement call on rubric Q12."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://help.salesforce.com/s/articleView?language=en_US&id=ai.agent_setup_select_model_provider.htm&type=5",
+   "quote": "But you can choose an AWS-Hosted or Google Gemini model option instead.",
+   "read_date": "2026-11-28",
+   "note": "Providers per maker pages: OpenAI (GPT-4.1 default in new Agentforce Builder), Anthropic (Claude Haiku 4.5, AWS-Hosted), Google (Gemini); BYOLLM supports OpenAI, Azure, Vertex, Bedrock; Models API lists Anthropic, Google, OpenAI."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://agentexchange.salesforce.com/explore/agentforce",
+   "quote": "Show 245 results",
+   "read_date": "2026-11-28",
+   "note": "Count seen 2026-11-28: 245 results on AgentExchange Agentforce page (filters: Actions, Subagents, Agents, MCP Servers). Library is official (Salesforce AgentExchange, formerly AppExchange). Count is the filter button on a JS-rendered page; read in browser."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "unknown",
+   "source_url": "https://www.salesforce.com/agentforce/ ; https://www.salesforce.com/platform/what-is-hyperforce/ ; https://developer.salesforce.com/docs/ai/agentforce/overview",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for documented self-hosting or deployment of Agentforce into the customer's own servers or cloud account."
+  },
+  {
+   "product": "Agentforce (Salesforce)",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "Free ($0, Salesforce Foundations); paid usage from $5 per user per month (Agentforce User License, requires Flex Credits)",
+   "source_url": "https://www.salesforce.com/agentforce/pricing/",
+   "quote": "Get started with Agentforce for free, for any use case.",
+   "read_date": "2026-12-01",
+   "note": "Plan: Salesforce Foundations ($0; Agentforce Builder, Prompt Builder, Agent Script, Agentforce Coworker). Cheapest paid options on page: Agentforce User License $5 USD/User/Month (requires Flex Credits); Flex Credits $500 USD per 100k credits; Conversations $2 per conversation; Coworker $50/user/month. Page: \"Contact a sales representative for detailed pricing information.\" Re-read 1 Dec in a browser: the page shows Foundations at $0 with \"Try for free\" and states no contract requirement."
+  },
+  {
+   "product": "Manus",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://manus.im/docs/features/desktop.md",
+   "quote": "A computer in the cloud that Manus uses for each task.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Manus cloud service (maker-hosted cloud sandbox, default)."
+  },
+  {
+   "product": "Manus",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "yes",
+   "source_url": "https://help.manus.im/en/articles/15392111-what-is-the-cloud-computer",
+   "quote": "The Manus Cloud Computer is a dedicated, persistent virtual machine in the cloud",
+   "read_date": "2026-11-28",
+   "note": "Maker-hosted single-tenant environment. Applies to: the Cloud Computer, a separate subscription. The default cloud sandbox is a temporary per-task computer. Manus Studio can also work on the user's own computer (docs: 'Your own computer')."
+  },
+  {
+   "product": "Manus",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "no",
+   "source_url": "https://manus.im/terms",
+   "quote": "We retain all rights, title, and interest in and to the Usage Data (as defined below), the Services",
+   "read_date": "2026-11-28",
+   "note": "Terms of Service: the maker states it retains all rights in the Services and grants a limited licence to use them. No public LICENSE file or source repository for the core product was found on the maker's pages (the docs repository is listed as private)."
+  },
+  {
+   "product": "Manus",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "yes",
+   "source_url": "https://manus.im/pricing",
+   "quote": "Free $0 / month Try Manus on simple tasks Get started 300 credits / day",
+   "read_date": "2026-12-01",
+   "note": "Free plan, 300 credits per day. Docs also list a Free Plan: https://manus.im/docs/introduction/plans.md. Re-read 1 Dec after the Black Friday offer ended: Free $0 with 300 credits a day unchanged."
+  },
+  {
+   "product": "Manus",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "unknown",
+   "source_url": "https://manus.im/docs/models/manus-flex.md ; https://manus.im/docs/models/built-in-models.md ; https://manus.im/terms",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Re-checked 2026-11-28 under policy (b). Docs show the default mode as 'Manus 2.0' and do not say who trains the model behind it. Manus Flex lets users connect their own provider key; the built-in model list covers media models from ByteDance, Google, OpenAI and others, not the agent's language model."
+  },
+  {
+   "product": "Manus",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://manus.im/docs/features/cloud-browser.md",
+   "quote": "Manus can actually operate this browser like a real person—visiting websites, clicking buttons, filling forms, extracting data",
+   "read_date": "2026-11-28",
+   "note": "Cloud Browser (maker-hosted). A Browser Operator extension for the user's own browser is also documented: https://manus.im/docs/features/browser-operator.md."
+  },
+  {
+   "product": "Manus",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://manus.im/docs/automations.md",
+   "quote": "It can run the work on a schedule, respond when something happens in a connected app",
+   "read_date": "2026-11-28",
+   "note": "Automations: Schedule, Triggered task, Advanced automation (Beta). Pricing page: Free 2 automations, Pro 20 automations."
+  },
+  {
+   "product": "Manus",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://manus.im/docs/features/wide-research.md",
+   "quote": "Wide Research deploys hundreds of independent agents that work in parallel.",
+   "read_date": "2026-11-28",
+   "note": "Wide Research (parallel multi-agent). Parallel Tasks page also documents a main task that starts and manages separate tasks: https://manus.im/docs/features/parallel-tasks.md."
+  },
+  {
+   "product": "Manus",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://manus.im/docs/features/projects.md",
+   "quote": "Projects let you create persistent workspaces with shared instructions and files, so every new task starts with the right context.",
+   "read_date": "2026-11-28",
+   "note": "Projects (instructions + knowledge-base files). Docs welcome page also mentions 'a persistent file system'; Cloud Computer is described as 'persistent'."
+  },
+  {
+   "product": "Manus",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://manus.im/docs/features/skills.md",
+   "quote": "Manus Skills are modular, file-system-based resources that encapsulate a specific capability or workflow.",
+   "read_date": "2026-11-28",
+   "note": "Skills: Build with Manus, Upload a skill (.zip/.skill/folder), Import from GitHub, invoked with a slash command. Projects also hold a 'master instruction'."
+  },
+  {
+   "product": "Manus",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://manus.im/team",
+   "quote": "Manus Team includes a free Guest User role.",
+   "read_date": "2026-11-28",
+   "note": "Applies to: Team plan. Same page lists 'Admin dashboard with usage tracking and access control' and 'SSO integration and granular sharing permissions'."
+  },
+  {
+   "product": "Manus",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://manus.im/docs/website-builder/access-control.md",
+   "quote": "Build applications that are only accessible to your team, such as an internal dashboard or a knowledge base.",
+   "read_date": "2026-11-28",
+   "note": "Website/web app builder: apps created by prompt, with login and role-based access ('Make the /admin section of this site accessible only to users with the Admin role')."
+  },
+  {
+   "product": "Manus",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://manus.im/docs/models/manus-flex.md",
+   "quote": "OpenAI, Anthropic, Google AI Studio, xAI, Meta, OpenRouter, Fireworks, and Modal.",
+   "read_date": "2026-11-28",
+   "note": "Manus Flex (beta): bring your own API key; providers listed: OpenAI, Anthropic, Google AI Studio, xAI, Meta, OpenRouter, Fireworks, Modal. Pricing page lists Flex under Pro."
+  },
+  {
+   "product": "Manus",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://manus.im/docs/integrations/connectors.md",
+   "quote": "Manus currently offers 416 connectors in its catalog.",
+   "read_date": "2026-11-28",
+   "note": "416 connectors (13 App, 369 MCP, 34 API key), official catalog listed by Manus; page last updated Nov 2, 2026. Skills library ('Add from official') also exists; count not shown."
+  },
+  {
+   "product": "Manus",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "unknown",
+   "source_url": "https://manus.im/docs/llms.txt ; https://manus.im/team ; https://manus.im/pricing ; https://manus.im/docs/features/desktop.md",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for documented self-hosting or deployment into a customer's own cloud account in the docs index, Team/Enterprise page and pricing page."
+  },
+  {
+   "product": "Manus",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "Free ($0/month, 300 credits/day)",
+   "source_url": "https://manus.im/pricing",
+   "quote": "Free $0 / month Try Manus on simple tasks Get started 300 credits / day",
+   "read_date": "2026-12-01",
+   "note": "Free plan: 300 credits per day, Manus 2.0 Lite, 3 tasks at once, 2 automations. Cheapest paid plan: Pro, $17/month billed yearly or $20/month billed monthly (4,000 credits/month, Manus 2.0 and 2.0 Max, Wide Research, Manus Flex, 20 automations). Max $200/month. Team and Enterprise plans on https://manus.im/team (seat-based; calculator on page). Prices read on 2026-11-28 during a Black Friday promotion shown on the page. Re-read 1 Dec after the Black Friday offer ended: Free $0 with 300 credits a day unchanged."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://www.lindy.ai/security.md",
+   "quote": "Lindy runs on enterprise-grade cloud infrastructure with hardened access controls.",
+   "read_date": "2026-11-28",
+   "note": "Maker-hosted cloud service; applies to: Lindy (hosted product). Sign-up via chat.lindy.ai."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "unknown",
+   "source_url": "https://www.lindy.ai/security.md ; https://www.lindy.ai/enterprise.md ; https://docs.lindy.ai/resources/security.md ; https://docs.lindy.ai/llms.txt",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for: documentation of a dedicated per-customer environment, or running on the company's own machine, server or cloud account. Pages checked: security, enterprise, docs index."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "no",
+   "source_url": "https://www.lindy.ai/terms-of-service",
+   "quote": "We are the owner or the licensee of all intellectual property rights in our Services, including all source code, databases, functionality, software",
+   "read_date": "2026-11-28",
+   "note": "Terms of Service text on source code ownership; users are granted a personal, non-exclusive, non-transferable licence to use the Services. No public LICENSE file or source repository found on the maker's pages."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "no",
+   "source_url": "https://www.lindy.ai/pricing",
+   "quote": "The free credits last 7 days.",
+   "read_date": "2026-11-28",
+   "note": "Free tier: $50 in credits that last 7 days (a trial, per the rubric). Paid usage then starts per user per month: Team from $49.99 on the HTML pricing page, $29.99 on /pricing.md (both served 2026-11-28). Applies to: hosted product."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "no",
+   "source_url": "https://www.lindy.ai/enterprise.md",
+   "quote": "Anthropic, OpenAI, Gemini and the top frontier models. Pick the right one per job, and control access.",
+   "read_date": "2026-11-28",
+   "note": "Maker's page lists models from Anthropic, OpenAI and Gemini as the models available in Lindy."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://www.lindy.ai/",
+   "quote": "Lindy can drive the browser like a person would (Pro and up)",
+   "read_date": "2026-11-28",
+   "note": "Homepage FAQ; pricing page also lists 'Computer use on Pro and Max'. Applies to: Pro and Max plans. Docs also describe saved website logins used by Lindy's browser."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://docs.lindy.ai/teammate/routines.md",
+   "quote": "Set up a job Lindy can run on a schedule or when something happens.",
+   "read_date": "2026-11-28",
+   "note": "Routines page: schedule (daily, weekly, monthly) or event triggers."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "unknown",
+   "source_url": "https://docs.lindy.ai/llms.txt ; https://docs.lindy.ai/export-full-docs.md ; https://docs.lindy.ai/features/ad-hoc-tasks.md ; https://www.lindy.ai/changelog.md",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for: documentation of agents delegating work to other agents or multi-agent handoff, in the docs index, full docs export, ad hoc tasks page and changelog."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://docs.lindy.ai/teammate/memory.md",
+   "quote": "Lindy saves files here as it works, and you can add, edit, and organize the files it uses.",
+   "read_date": "2026-11-28",
+   "note": "Memory page: versioned file system with Personal, Team and System scopes; a .memory/ area holds durable knowledge across tasks. Applies to: hosted product."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://docs.lindy.ai/teammate/skills.md",
+   "quote": "A skill is a set of instructions Lindy can reuse for a job",
+   "read_date": "2026-11-28",
+   "note": "Skills page: personal skills and workspace-shared skills; also Teach a task and routine prompts."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://docs.lindy.ai/start-here/team-setup.md",
+   "quote": "Pick a role: Member or Admin",
+   "read_date": "2026-11-28",
+   "note": "Team Setup page: Member and Admin roles at invite, plus an Owner role; admins/owners manage seats, credit limits and team files/connections."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://docs.lindy.ai/teammate/artifacts.md",
+   "quote": "Ask Lindy for a dashboard, a report, or a page and it doesn't hand back a file to open.",
+   "read_date": "2026-11-28",
+   "note": "Artifacts: live pages Lindy builds and hosts (dashboards, reports); Apps page: web apps Lindy builds from a chat description. Visibility: only you / workspace / public."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://www.lindy.ai/enterprise.md",
+   "quote": "Anthropic, OpenAI, Gemini and the top frontier models. Pick the right one per job, and control access.",
+   "read_date": "2026-11-28",
+   "note": "Providers named: Anthropic, OpenAI, Gemini. Docs also describe a model selector per task."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://www.lindy.ai/integrations.md",
+   "quote": "Lindy connects to 2,733 apps listed below, plus any MCP server.",
+   "read_date": "2026-11-28",
+   "note": "Count visible 2026-11-28: 2,733 integrations (maker states 3,000+ on pricing/home). Library kind: official (maker's directory)."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "unknown",
+   "source_url": "https://www.lindy.ai/security.md ; https://www.lindy.ai/enterprise.md ; https://docs.lindy.ai/llms.txt ; https://docs.lindy.ai/export-full-docs.md",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for: documented self-hosting, on-premises or deployment into the customer's own cloud account, in security, enterprise and the full docs export."
+  },
+  {
+   "product": "Lindy",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "from $29.99/month per user (Team)",
+   "source_url": "https://www.lindy.ai/pricing.md",
+   "quote": "Team Buy the credits you need. $29.99/mo",
+   "read_date": "2026-12-01",
+   "note": "Re-read 1 Dec: the HTML pricing page and pricing.md now both show $29.99/mo for Team (on 28 Nov the HTML page had shown $49.99)."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/docs/admin/security",
+   "quote": "Our infrastructure is continuously scanned for vulnerabilities and patched within strict SLAs",
+   "read_date": "2026-11-28",
+   "note": "applies to: Relevance AI cloud (maker-hosted SaaS; app.relevanceai.com). Maker operates the infrastructure; data stored in the region chosen at signup (US, EU/UK or AU)."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "no",
+   "source_url": "https://relevanceai.com/docs/admin/security",
+   "quote": "Relevance operates on a multi-tenanted architecture where customer data is logically separated",
+   "read_date": "2026-11-28",
+   "note": "applies to: maker-hosted cloud. Same page also says: a separate service and database exists for Enterprise customers with FGA controls enabled; 'Single-tenant options are currently in the works'."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "no",
+   "source_url": "https://relevanceai.com/terms-and-conditions",
+   "quote": "decompile or reverse engineer the Software or any part of it, or otherwise attempt to derive its source code",
+   "read_date": "2026-11-28",
+   "note": "Terms of service list this as a restriction on the Software; no public source repository or open-source licence found for the platform core. (Maker also publishes a separate public GitHub repo, RelevanceAI/agent-skills, a reference for coding assistants; no LICENSE file seen at raw.githubusercontent.com on read date.)"
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "no",
+   "source_url": "https://relevanceai.com/docs/get-started/pricing",
+   "quote": "The Free plan is retired for new signups and existing accounts.",
+   "read_date": "2026-11-28",
+   "note": "Pricing docs list Pro, Team and Enterprise only. Cheapest paid plan: Pro, $19/month billed annually ($29/month billed monthly)."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "no",
+   "source_url": "https://relevanceai.com/docs/admin/security",
+   "quote": "We take it one step further and host our own OpenAI models, and open source ones like LLaMA and Fireworks",
+   "read_date": "2026-11-28",
+   "note": "Maker's security page lists the model vendors: GPT (OpenAI) and Claude (Anthropic), plus open-source models the maker hosts in its own AWS and Azure environments. Same page: 'We don't train any models on your data, ever.'"
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/docs/integrations/popular-integrations/airtop",
+   "quote": "The Airtop integration enables your AI agents and tools to perform browser automation tasks",
+   "read_date": "2026-11-28",
+   "note": "Browser automation is documented via the Airtop integration (clicking, typing, scrolling, extracting data, screenshots); needs the customer's own Airtop account/API key. A separate Chrome extension sends page content to agent chat. Applies to: cloud product."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/docs/build/agents/build-your-agent/agent-triggers/scheduled-triggers",
+   "quote": "Recurring schedules run your Agent automatically at set intervals — daily, weekly, monthly, or on a custom cadence.",
+   "read_date": "2026-11-28",
+   "note": "Scheduled Triggers page also documents cron expressions (AWS EventBridge format) and one-time messages at future times."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/docs/get-started/core-concepts/workforces",
+   "quote": "A Workforce is a team of AI agents that work together to complete multi-step tasks.",
+   "read_date": "2026-11-28",
+   "note": "Workforces: visual canvas where agents hand off to each other (AI-decided connections, fixed sequences or conditional logic)."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/docs/build/agents/build-your-agent/memory",
+   "quote": "What your agent remembers across all conversations and agent runs moving forward.",
+   "read_date": "2026-11-28",
+   "note": "Long-Term Memory persists across conversations. Knowledge (uploaded files, Google Drive, SharePoint, Notion, websites) is also stored for agents to search."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/docs/build/agents/build-your-agent/prompt",
+   "quote": "The Prompt is the core set of instructions that your agent follows every time it works on a task.",
+   "read_date": "2026-11-28",
+   "note": "Customers write their own agent prompts and build their own Tools (no-code tool builder); saved prompts for Chat are documented as limited availability. Applies to: cloud product."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/docs/admin/project-management/add-members",
+   "quote": "Members in your organization can be assigned the following roles: Admin, Editor, Chat, and Viewer.",
+   "read_date": "2026-11-28",
+   "note": "Standard roles in projects/organizations. Enterprise plan adds RBAC (docs: /enterprise/rbac), SSO (SAML) and audit logs per the pricing docs. Pro plan: 2 build users; Team: 5 build users + 45 end users."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/docs/build/agents/build-your-agent/agent-settings/task-view",
+   "quote": "you can create specialized dashboards that show only the task activity relevant to particular workflows or responsibilities",
+   "read_date": "2026-11-28",
+   "note": "Applies to: custom Task Views, set up without code in the agent's settings; they filter the agent's task activity by tool. Team and Enterprise plans also list an Analytics Dashboard. Website Builder (Chat) generates websites from a prompt. Scope of 'pages/views' is a judgement call: see notes."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/docs/build/agents/build-your-agent/prompt",
+   "quote": "manually choose a specific provider and model type",
+   "read_date": "2026-11-28",
+   "note": "Providers documented in the docs: OpenAI, Anthropic (Claude), Google (Gemini), Azure, OpenRouter; pricing docs list 'Bring your own LLM' on all plans."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "yes",
+   "source_url": "https://relevanceai.com/integrations",
+   "quote": "Showing 48 of 2,728 integrations",
+   "read_date": "2026-11-28",
+   "note": "Official library: 2,728 integrations shown on relevanceai.com/integrations on read date (docs/pricing say '2,000+'). Separate official Marketplace (marketplace.relevanceai.com) of agents/tools by Relevance staff and community Builders; no total count shown on read date."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "unknown",
+   "source_url": "https://relevanceai.com/docs/admin/security ; https://relevanceai.com/docs/enterprise/quick-start-guide ; https://relevanceai.com/enterprise ; https://relevanceai.com/docs/get-started/pricing",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "Looked for documented self-hosting, on-premises or deployment into the customer's own cloud account on the security, enterprise, pricing and docs pages."
+  },
+  {
+   "product": "Relevance AI",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "$19/month (Pro, billed annually; $29/month billed monthly)",
+   "source_url": "https://relevanceai.com/docs/get-started/pricing",
+   "quote": "Pro — $19 / month annual, $29 / month monthly",
+   "read_date": "2026-11-28",
+   "note": "Plan: Pro. Includes 2,500 Actions/month, $20/month Vendor Credits, unlimited agents and tools, 2 build users, 1 project. Team: $234/month annual ($349 monthly). Enterprise: custom. Free plan retired."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "1",
+   "question": "Can a company use it without hosting or maintaining anything itself?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/pricing",
+   "quote": "We handle maintenance, security updates, and harness upgrades.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "2",
+   "question": "Do a company's agents run on infrastructure used by that company alone?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/",
+   "quote": "We set up and run a dedicated server for you.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "3",
+   "question": "Is the core open source?",
+   "answer": "no",
+   "source_url": "",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index. CRHQ is a managed service; its source code is not public."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "4",
+   "question": "Is there a free plan?",
+   "answer": "no",
+   "source_url": "https://crhq.ai/",
+   "quote": "$19 for 7 days on a dedicated CRHQ server.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index. The $19 trial is paid, so it does not count as a free plan."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "5",
+   "question": "Is it made by the company that trains the AI models it runs on?",
+   "answer": "no",
+   "source_url": "https://crhq.ai/",
+   "quote": "Claude Code Claude subscription Codex GPT from ChatGPT Cursor Agents Composer · Grok Gemini · Kimi Z.ai GLM",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index. CRHQ does not train models; the home page lists the providers its agents use."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "6",
+   "question": "Can agents use a web browser to act on websites?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/pricing",
+   "quote": "persistent memory, browser automation, and database access.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "7",
+   "question": "Can agents run work on a schedule, without a person starting it?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/",
+   "quote": "Set jobs to run once or repeat on a schedule.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "8",
+   "question": "Can agents hand work to other agents?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/canvas",
+   "quote": "agent teams that delegate to each other",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "9",
+   "question": "Do agents keep memory and files from one session to the next?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/pricing",
+   "quote": "unlimited scheduled jobs, persistent memory, browser automation, and database access.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "10",
+   "question": "Can a company add its own reusable skills or instructions?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/pricing",
+   "quote": "unlimited skills (including custom skills)",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "11",
+   "question": "Can several people of a company work in the same workspace, with roles and permissions?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/faq",
+   "quote": "Roles and permissions make it possible to define who can access which agents, which sessions and which pages.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "12",
+   "question": "Can a company build its own pages, views or dashboards for the work without writing code?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/",
+   "quote": "you choose your name, logo, pages and data, or have the CRHQ Theme Builder agent build them for you.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index. No-code: pages are chosen or built by the Theme Builder agent in conversation."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "13",
+   "question": "Can it use models from more than one AI provider?",
+   "answer": "yes",
+   "source_url": "https://crhq.ai/",
+   "quote": "Claude Code Claude subscription Codex GPT from ChatGPT Cursor Agents Composer · Grok Gemini · Kimi Z.ai GLM",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "14",
+   "question": "Is there a public library of skills, plugins or integrations with more than 100 entries?",
+   "answer": "no",
+   "source_url": "",
+   "quote": "",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index. No public library of more than 100 skills or integrations."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "15",
+   "question": "Can a company run it on its own servers or in its own cloud account?",
+   "answer": "no",
+   "source_url": "https://crhq.ai/security",
+   "quote": "Hosting: Hetzner (Hetzner Online GmbH, Germany) runs every server in the region you choose, and our own systems in Germany.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  },
+  {
+   "product": "CRHQ",
+   "question_id": "price",
+   "question": "Starting price (as published)",
+   "answer": "$19 for a 7-day trial, then from $299/month per server (Standard); Pro $399; Enterprise $499 (EU) / $599 (US)",
+   "source_url": "https://crhq.ai/pricing",
+   "quote": "$19 for the first 7 days, then $299/month per server.",
+   "read_date": "2026-11-28",
+   "note": "CRHQ is the author of this Index."
+  }
+ ]
+}
